@@ -65,6 +65,9 @@ reCaptcha:
   siteKey                :
   secret                 :
 atom_feed:
+  collections:
+    - blog
+    - comic
   path                   : # blank (default) uses feed.xml
   hide                   : # true, false (default)
 search                   : # true, false (default)
