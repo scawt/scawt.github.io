@@ -371,3 +371,4 @@ feed:
   collections:
     - blog
     - comic
+  path: /rss.xml
