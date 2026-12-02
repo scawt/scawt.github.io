@@ -366,9 +366,3 @@ collections:
     sort_field: 'date'
     show_date: true
     sort_reverse: true
-
-feed:
-  collections:
-    - blog
-    - comic
-  path: "/rss.xml"
