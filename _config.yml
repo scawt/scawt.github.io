@@ -64,7 +64,7 @@ comments:
 reCaptcha:
   siteKey                :
   secret                 :
-atom_feed:
+feed:
   collections:
     - blog
     - comic
